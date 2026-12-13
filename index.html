@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Divakar Prajapati – Data Analyst, Risk & Credit Analytics</title>
+<meta name="claude:search" content="Personal portfolio website of a Mumbai-based data analyst with 3.5+ years of experience in risk scoring, customer segmentation and predictive models. Shows an interactive data workflow from raw data to decisions, skills, experience and contact details. Resembles an online resume or data science portfolio.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#eef2f6;--surface:#fff;--ink:#10223a;--muted:#52627a;--line:#d3dce8;--teal:#0f7f82;--amber:#c97b10;--soft:#dff1f1;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1826;--surface:#14263a;--ink:#e8eef6;--muted:#9bacc2;--line:#27405c;--teal:#4cc9c9;--amber:#f0b04a;--soft:#12363f}}
+:root[data-theme="dark"]{--bg:#0d1826;--surface:#14263a;--ink:#e8eef6;--muted:#9bacc2;--line:#27405c;--teal:#4cc9c9;--amber:#f0b04a;--soft:#12363f}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 "IBM Plex Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","IBM Plex Sans",sans-serif;line-height:1.1;margin:0}
+a{color:var(--teal)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+nav{display:flex;gap:18px;justify-content:flex-end;padding:18px 0;flex-wrap:wrap;font-size:15px}
+nav a{color:var(--muted);text-decoration:none}nav a:hover{color:var(--ink)}
+.hero{padding:28px 0 20px}
+.hero h1{font-size:clamp(40px,8vw,84px);font-weight:800;letter-spacing:-.03em}
+.hero p.role{font-size:clamp(18px,2.4vw,24px);color:var(--muted);margin:14px 0 0;max-width:34em}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.btn{display:inline-block;padding:11px 20px;border-radius:6px;font-weight:600;text-decoration:none;border:2px solid var(--ink);color:var(--ink)}
+.btn.main{background:var(--ink);color:var(--bg)}
+section{padding:44px 0}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:8px}
+.lead{color:var(--muted);max-width:44em;margin:0 0 24px}
+/* pipeline */
+.pipe{background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);border-bottom:1px solid var(--line)}
+.steps button{font:600 14px/1.3 "IBM Plex Sans",sans-serif;background:none;border:0;border-right:1px solid var(--line);padding:16px 8px;color:var(--muted);cursor:pointer;text-align:center}
+.steps button:last-child{border-right:0}
+.steps button[aria-selected="true"]{background:var(--soft);color:var(--ink);box-shadow:inset 0 -4px 0 var(--teal)}
+.steps b{display:block;font-size:20px;font-family:"Bricolage Grotesque",sans-serif}
+.panel{padding:24px;display:grid;grid-template-columns:1fr 1.2fr;gap:28px}
+.panel h3{font-size:26px;margin-bottom:8px}
+.panel p{margin:0 0 12px;color:var(--muted)}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.tags span{background:var(--soft);padding:2px 10px;border-radius:99px;font-size:13px;font-weight:500}
+.viz{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13.5px;font-variant-numeric:tabular-nums}
+th,td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+th{color:var(--muted);font-weight:600}
+td.bad{background:rgba(201,123,16,.18);color:var(--amber);font-weight:600}
+td.new{background:var(--soft);font-weight:600}
+.note{font-size:12.5px;color:var(--muted);margin-top:8px}
+svg text{fill:var(--muted);font:12px "IBM Plex Sans",sans-serif}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.stat{border-top:3px solid var(--teal);padding-top:10px}
+.stat strong{display:block;font:800 36px "Bricolage Grotesque",sans-serif}
+.stat span{color:var(--muted);font-size:14px}
+/* experience */
+.job{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:22px;margin-bottom:16px}
+.job header{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+.job h3{font-size:22px}.job time{color:var(--muted);font-size:14px}
+.job ul{margin:8px 0 0;padding-left:20px}.job li{margin-bottom:6px;max-width:70ch}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.skills div{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px}
+.skills h3{font-size:18px;margin-bottom:10px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.two>div{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:20px}
+.two h3{font-size:20px;margin-bottom:8px}.two ul{margin:0;padding-left:20px}
+footer{padding:44px 0 60px;border-top:1px solid var(--line)}
+footer h2{margin-bottom:12px}
+footer p{margin:4px 0}
+@media (max-width:760px){.panel,.two{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.steps button{font-size:12px;padding:12px 2px}}
+@media print{nav,.cta{display:none}body{background:#fff;color:#000}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="Sections"><a href="#workflow">Workflow</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<header class="hero">
+<h1>Divakar Prajapati</h1>
+<p class="role">Data analyst in Mumbai. I turn transaction and behaviour data into risk scores, customer segments and decisions a business can act on.</p>
+<div class="cta"><a class="btn main" href="#workflow">See how I work</a><a class="btn" href="mailto:divakarprajapati3@gmail.com">Email me</a></div>
+</header>
+
+<section id="workflow" aria-labelledby="wf">
+<h2 id="wf">From raw data to a decision</h2>
+<p class="lead">This is the path I follow on every project. Select a step to see what happens and the tools I use.</p>
+<div class="pipe">
+<div class="steps" role="tablist" aria-label="Data workflow steps"></div>
+<div class="panel" id="panel" role="tabpanel" aria-live="polite"></div>
+</div>
+<p class="note">All tables and charts here are made-up sample data, drawn to show the method. They are not client data.</p>
+</section>
+
+<section aria-label="Numbers">
+<div class="stats">
+<div class="stat"><strong>3.5+</strong><span>years in data analytics</span></div>
+<div class="stat"><strong>100,000+</strong><span>records cleaned for reporting</span></div>
+<div class="stat"><strong>100+</strong><span>billing discrepancies resolved each month</span></div>
+<div class="stat"><strong>~30%</strong><span>less manual reporting through Power BI automation</span></div>
+</div>
+</section>
+
+<section id="about" aria-labelledby="ab">
+<h2 id="ab">About</h2>
+<p class="lead">I build customer risk-scoring, segmentation and classification models (Logistic Regression, Random Forest, XGBoost) that support credit, revenue and retention decisions. I check every model with ROC-AUC, precision, recall and cross-validation. I am now focusing on credit risk and risk analytics roles in financial services.</p>
+</section>
+
+<section id="experience" aria-labelledby="ex">
+<h2 id="ex">Experience</h2>
+<article class="job">
+<header><div><h3>Associate – Data Analyst</h3><div>Knowledge Works Global Ltd</div></div><time>Dec 2023 – Present</time></header>
+<ul>
+<li>Built end-to-end customer analytics pipelines with feature engineering on transaction, production and behaviour data. Outputs include purchase frequency, contribution margin, cost ratio and retention score.</li>
+<li>Developed and validated classification models (Logistic Regression, Random Forest, XGBoost) to separate high-value customers from low-margin or higher-risk ones.</li>
+<li>Designed a risk-scoring and segmentation framework that ranks clients by profitability, cost impact and engagement, guiding retention strategy and production planning.</li>
+<li>Evaluated models with ROC-AUC, precision, recall and cross-validation to keep predictions stable.</li>
+<li>Delivered dashboards and reports that turn model output into recommendations on revenue, retention and cost.</li>
+</ul>
+</article>
+<article class="job">
+<header><div><h3>Analyst</h3><div>eclerx</div></div><time>Aug 2021 – Aug 2022</time></header>
+<ul>
+<li>Investigated and resolved 100+ monthly billing discrepancies using SQL, Excel and Salesforce.</li>
+<li>Cleaned and processed 100,000+ records to improve data quality for reporting.</li>
+<li>Built automated Power BI dashboards that cut manual reporting by about 30%.</li>
+<li>Won the Employee Quarterly Excellence Award for performance and accuracy.</li>
+</ul>
+</article>
+</section>
+
+<section id="skills" aria-labelledby="sk">
+<h2 id="sk">Skills</h2>
+<div class="skills">
+<div><h3>Programming & data</h3><div class="tags"><span>Python</span><span>Pandas</span><span>NumPy</span><span>SQL</span><span>BigQuery</span><span>R</span><span>ETL</span></div></div>
+<div><h3>Machine learning</h3><div class="tags"><span>Logistic Regression</span><span>Random Forest</span><span>XGBoost</span><span>Feature engineering</span><span>Customer scoring</span></div></div>
+<div><h3>Risk & business analytics</h3><div class="tags"><span>Risk scoring</span><span>Risk assessment</span><span>Segmentation</span><span>Profitability analysis</span><span>Retention strategy</span></div></div>
+<div><h3>BI & visualization</h3><div class="tags"><span>Power BI</span><span>Tableau</span><span>Looker Studio</span><span>Google Analytics</span><span>MIS reporting</span></div></div>
+<div><h3>Platforms</h3><div class="tags"><span>Google Cloud</span><span>Vertex AI</span><span>Salesforce</span><span>JIRA</span><span>GitHub</span><span>MS Office</span></div></div>
+</div>
+</section>
+
+<section aria-labelledby="ed">
+<h2 id="ed" style="margin-bottom:16px">Education and certifications</h2>
+<div class="two">
+<div><h3>Education</h3><ul><li>M.Sc. Data Science, University of Mumbai</li><li>B.Sc. Information Technology, Tolani College, Mumbai</li></ul></div>
+<div><h3>Certifications</h3><ul><li>Master’s Program in Data Analytics, Simplilearn</li><li>SQL for Data Analytics, Udemy</li><li>Fundamentals of Digital Marketing, Google</li></ul></div>
+</div>
+</section>
+</div>
+
+<footer id="contact"><div class="wrap">
+<h2>Let’s talk</h2>
+<p>Open to credit risk, risk analytics and data analyst roles.</p>
+<p><a href="mailto:divakarprajapati3@gmail.com">divakarprajapati3@gmail.com</a></p>
+<p><a href="tel:+918355876196">+91 8355876196</a></p>
+<p><a href="https://linkedin.com/in/divakar-prajapati-56a930159">linkedin.com/in/divakar-prajapati-56a930159</a></p>
+</div></footer>
+
+<script>
+(function(){
+function tbl(h,rows,cls){return '<table><tr>'+h.map(function(x){return '<th>'+x+'</th>'}).join('')+'</tr>'+rows.map(function(r){return '<tr>'+r.map(function(c,i){var k=(cls&&cls[i])||'';if(typeof c==='object'){k=c.k;c=c.v}return '<td class="'+k+'">'+c+'</td>'}).join('')+'</tr>'}).join('')+'</table>'}
+function roc(){
+var pts=function(p){var s='M40 190';for(var i=1;i<=20;i++){var x=i/20,y=1-Math.pow(1-x,p);s+=' L'+(40+x*200).toFixed(1)+' '+(190-y*170).toFixed(1)}return s};
+return '<svg viewBox="0 0 270 220" width="100%" role="img" aria-label="Sample ROC curves for three models"><rect x="40" y="20" width="200" height="170" fill="none" stroke="var(--line)"/><line x1="40" y1="190" x2="240" y2="20" stroke="var(--line)" stroke-dasharray="4"/>'+
+'<path d="'+pts(2.2)+'" fill="none" stroke="var(--muted)" stroke-width="2"/><path d="'+pts(3.2)+'" fill="none" stroke="var(--amber)" stroke-width="2"/><path d="'+pts(4.2)+'" fill="none" stroke="var(--teal)" stroke-width="3"/>'+
+'<text x="40" y="208">False positive rate</text><text x="8" y="14">True positive rate</text><text x="150" y="150" style="fill:var(--teal)">XGBoost</text><text x="150" y="168" style="fill:var(--amber)">Random Forest</text><text x="150" y="184">Logistic Regression</text></svg>'}
+function scatter(){
+var seed=7,r=function(){seed=(seed*9301+49297)%233280;return seed/233280},o='';
+var g=[{n:'High value',c:'var(--teal)',cx:.25,cy:.75},{n:'Watch',c:'var(--muted)',cx:.5,cy:.45},{n:'Low margin / higher risk',c:'var(--amber)',cx:.78,cy:.2}];
+g.forEach(function(s){for(var i=0;i<26;i++){var x=Math.min(.97,Math.max(.03,s.cx+(r()-.5)*.28)),y=Math.min(.97,Math.max(.03,s.cy+(r()-.5)*.28));o+='<circle cx="'+(40+x*220).toFixed(1)+'" cy="'+(190-y*170).toFixed(1)+'" r="4" fill="'+s.c+'" opacity=".85"/>'}});
+return '<svg viewBox="0 0 280 230" width="100%" role="img" aria-label="Sample customer segments by cost ratio and contribution margin"><rect x="40" y="20" width="220" height="170" fill="none" stroke="var(--line)"/>'+o+'<text x="40" y="208">Cost ratio (low to high)</text><text x="8" y="14">Contribution margin</text><text x="46" y="222" style="fill:var(--teal)">High value</text><text x="120" y="222">Watch</text><text x="170" y="222" style="fill:var(--amber)">Low margin / higher risk</text></svg>'}
+var S=[
+{t:'Collect',tool:['SQL','BigQuery','Salesforce'],p:'Pull transaction, production and behaviour records from different systems into one place with SQL.',v:function(){return tbl(['cust_id','order_date','amount','cost','region'],[['C101','2026-01-04','12,400','8,100','West'],['C101','2026-01-04','12,400','8,100','West'],['C102','2026-01-09',{k:'bad',v:'–'},'3,900','North'],['C103','09/01/26','7,250','5,600',{k:'bad',v:'west '}]])+'<p class="note">Raw extract: duplicates, gaps and mixed formats.</p>'}},
+{t:'Clean',tool:['Python','Pandas','ETL'],p:'Remove duplicates, fix formats, handle missing values and check totals against billing so the numbers can be trusted.',v:function(){return tbl(['cust_id','order_date','amount','cost','region'],[['C101','2026-01-04','12,400','8,100','West'],['C102','2026-01-09',{k:'new',v:'6,300 (filled)'},'3,900','North'],['C103','2026-01-09','7,250','5,600',{k:'new',v:'West'}]])+'<p class="note">One row per order, one date format, one spelling per region.</p>'}},
+{t:'Engineer features',tool:['Python','NumPy','Feature engineering'],p:'Turn clean records into measures that describe each customer: how often they buy, what they earn you, what they cost and how likely they are to stay.',v:function(){return tbl(['cust_id','purchase_freq','contrib_margin','cost_ratio','retention_score'],[['C101','14','34.7%','65.3%','0.82'],['C102','5','38.1%','61.9%','0.55'],['C103','3','22.8%','77.2%','0.31']],['','','new','new','new'])+'<p class="note">Highlighted columns are the risk and profitability indicators.</p>'}},
+{t:'Model & validate',tool:['Logistic Regression','Random Forest','XGBoost'],p:'Train classifiers to tell high-value customers from low-margin or higher-risk ones. Compare models with ROC-AUC, precision, recall and cross-validation so results hold on new data.',v:roc},
+{t:'Decide & report',tool:['Power BI','Tableau','Looker Studio'],p:'Score and rank every customer, group them into segments and publish dashboards with clear actions: where to retain, where to cut cost, where to plan production.',v:scatter}
+];
+var tabs=document.querySelector('.steps'),panel=document.getElementById('panel');
+function show(i){
+[].forEach.call(tabs.children,function(b,j){b.setAttribute('aria-selected',j===i?'true':'false')});
+var s=S[i];
+panel.innerHTML='<div><h3>'+s.t+'</h3><p>'+s.p+'</p><div class="tags">'+s.tool.map(function(x){return '<span>'+x+'</span>'}).join('')+'</div></div><div class="viz">'+s.v()+'</div>';
+}
+S.forEach(function(s,i){var b=document.createElement('button');b.setAttribute('role','tab');b.innerHTML='<b>'+(i+1)+'</b>'+s.t;b.onclick=function(){show(i)};tabs.appendChild(b)});
+show(0);
+})();
+</script>
+</body>
+</html>
